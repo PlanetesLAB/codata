@@ -2,6 +2,8 @@
 
 A lightweight, `no_std` Rust crate providing CODATA 2022 physical constants and IAU 2015 astronomical constants.
 
+[API documentation](https://docs.rs/codata/latest/codata/)
+
 ## Usage
 
 ### Direct Access & Aliases
